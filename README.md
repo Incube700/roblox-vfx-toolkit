@@ -1,6 +1,22 @@
 # BurnHeart VFX Toolkit
 
-A small, dependency-free Roblox Luau library for local combat feedback: expanding rings, pulses and particle bursts with explicit cleanup, capacity limits and distance culling. It is independent of any BurnHeartGames game.
+![Illustrated overview of rings, pulses, particles, flipbooks and allocation limits](docs/images/toolkit-overview.svg)
+
+**Make attacks, spells and interactions feel responsive in Roblox without writing a new effect system for every ability.** A small dependency-free Luau library for client-side visuals, independent of any BurnHeartGames game.
+
+| Build this | Use |
+| --- | --- |
+| Ground circles, attack warnings, shockwaves | Procedural expanding ring |
+| Magical flashes, hits, healing or pickup feedback | Neon pulse |
+| Sparks, dust, impact particles | Burst from your own ParticleEmitter |
+| Animated fire, smoke, magic textures | Sprite sheet flipbook configuration |
+| Control effect cost on busy scenes | Capacity limits, distance culling, cancellation and cleanup |
+
+The library handles visuals only: your game still decides when and where an effect happens. No combat, inventory, or networking code is included.
+
+[Try the demo](#install) · [Read the API](#api) · [Testing status](#verification)
+
+*The illustration shows the supported effect concepts. It is not captured Roblox gameplay.*
 
 **Status: v0.1.0 development preview.** The pure Luau core has tests. Studio and mobile performance need real-device validation; see Verification below. This is not a combat framework.
 
