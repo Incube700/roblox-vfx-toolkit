@@ -1,0 +1,59 @@
+{
+  "name": "BurnHeartVFX",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "BurnHeartVFX": {
+        "$path": "src/BurnHeartVFX"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "BurnHeartVFXDemo": {
+          "$path": "examples/Demo.client.luau"
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "BurnHeartTestFloor": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            100,
+            1,
+            100
+          ],
+          "Position": [
+            0,
+            -0.5,
+            0
+          ],
+          "Color": [
+            0.16,
+            0.19,
+            0.22
+          ]
+        }
+      },
+      "BurnHeartTestSpawn": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            6,
+            1,
+            6
+          ],
+          "Position": [
+            0,
+            0.5,
+            0
+          ],
+          "Neutral": true
+        }
+      }
+    }
+  }
+}
